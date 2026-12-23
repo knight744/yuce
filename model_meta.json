@@ -1,0 +1,29 @@
+{
+  "features": [
+    "NRS2002",
+    "凝血酶时间",
+    "ECOG",
+    "是否阻滞麻醉",
+    "总蛋白TP",
+    "白蛋白ALB",
+    "GLIM",
+    "总胆红素TBIL",
+    "中性粒细胞比例",
+    "BMI",
+    "ASA等级",
+    "手术时间min"
+  ],
+  "cutoff": 0.3728,
+  "cv_auc": 0.6729,
+  "train_auc": 0.7487,
+  "val_auc": 0.6739,
+  "val_brier": 0.2171,
+  "best_params": {
+    "colsample_bytree": 0.85,
+    "learning_rate": 0.02,
+    "max_depth": 2,
+    "n_estimators": 200,
+    "reg_lambda": 5.0,
+    "subsample": 0.7
+  }
+}
